@@ -4,6 +4,11 @@
 ## Programming languages
 - [Typescript](https://www.typescriptlang.org/)
 
+## SDK, devtools
+### Hot-Reload, Build
+- [Webpack](https://webpack.js.org/) - complex apps
+- [Parcel](https://parceljs.org/) - simple apps
+
 ## Client-side frameworks
 - [React](https://reactjs.org/)
 
