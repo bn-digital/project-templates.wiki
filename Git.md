@@ -1,5 +1,4 @@
-# Git
-## CLI Cheatsheet
+# CLI Cheatsheet
 ### Rename git origin url
 Use case: this morning you've discovered that remote repo url was changed and you want to sync up with it
 #### Get list of all remotes
