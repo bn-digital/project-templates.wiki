@@ -1,11 +1,21 @@
 ## Windows Powershell Cheatsheet'
-### New session
-- `[Win]+[R]` - `powershell`
+
+### Start new session
+- `[Win]+[R]` - `powershell` or
+- `[Win]+[R]` - `pwsh` if you have [PowerShell 7](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-7.1) installed
+
+### List env variables
+```powershell
+Get-ChildItem Env:
+```
 
 ### Get env variable
+
 ```powershell
-gv -ValueOnly <ENV-VAR-NAME>
+Get-Variable -ValueOnly <ENV-VAR-NAME>
 ```
+You can use `gv` alias insteadof `Get-Variable`
+
 
 ### Set env variable
 ```powershell
