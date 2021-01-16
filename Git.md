@@ -7,7 +7,7 @@ git remote -v
 ```
 #### Change repository url
 ```bash
- git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
+ git remote set-url origin https://github.com/bn-digital/<NEW-REPO-NAME>.git
 ```
 ### Rename local branch to follow remote
 Use case: this morning you've discovered that remote branch was renamed and you want to sync up with it
