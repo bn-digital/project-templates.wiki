@@ -12,4 +12,5 @@
 
 ## Client-side recommended dependencies
 ### React components
-- [React Responsive](https://www.npmjs.com/package/react-responsive) for working with media queries, breakpoints, mobile layout
+- [Responsive](https://www.npmjs.com/package/react-responsive) - media queries, breakpoints, mobile layout
+- [Slick](https://github.com/akiran/react-slick) - carousels, slides, swipers
