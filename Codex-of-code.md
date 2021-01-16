@@ -1,1 +1,1 @@
-Collection of tips, tricks, HowTo-s, guides, techniques and recipes to boost development skills and self productivity
+Collection of tips, tricks, HowTo-s, guides, techniques and recipes to boost programmiing skills and self productivity
