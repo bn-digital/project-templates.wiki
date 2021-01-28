@@ -9,6 +9,11 @@
 - [Webpack](https://webpack.js.org/) - complex apps
 - [Parcel](https://parceljs.org/) - simple apps
 
+### Package management
+- [Yarn](https://yarnpkg.com) - Primary default option
+#### Yarn plugins
+- [Typescript](https://github.com/yarnpkg/berry/tree/master/packages/plugin-typescript) for automatic `@types` exposion
+
 ## Client-side frameworks
 - [React](https://reactjs.org/)
 
