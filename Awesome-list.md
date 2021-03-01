@@ -9,7 +9,6 @@
 ### Plugins
 
 
-
 ## SDK, devtools
 ### System packages
 - [Scoop](https://scoop.sh/) - package management on Windows
@@ -37,7 +36,8 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /nores
 ```
 
 **Download**
-https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi
+- https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi
+- https://github.com/vladyslavvolkov/my-pc/releases/download/20200623/ubuntu.zip
 
 **Configure**
 ```powershell
