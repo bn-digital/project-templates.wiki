@@ -8,9 +8,31 @@
 - [Webstorm](https://www.jetbrains.com/webstorm/)
 ### Plugins
 
+
+
 ## SDK, devtools
 ### System packages
 - [Scoop](https://scoop.sh/) - package management on Windows
+
+#### Apps
+- windows-terminal
+
+#### CLI
+- nvm
+- busybox
+- aws
+- docker
+- minikube
+- skaffold
+- ngrok
+- pwsh
+
+### WSL
+
+```powershell
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+```
 
 ### Hot-Reload, Build
 - [Webpack](https://webpack.js.org/) - complex apps
