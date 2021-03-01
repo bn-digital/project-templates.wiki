@@ -36,6 +36,9 @@ dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux 
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
 ```
 
+**Download**
+https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi
+
 **Configure**
 ```powershell
 wsl --set-default-version 2
