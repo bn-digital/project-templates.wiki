@@ -16,8 +16,12 @@ Get-Variable -ValueOnly <ENV-VAR-NAME>
 ```
 You can use `gv` alias insteadof `Get-Variable`
 
-
 ### Set env variable
 ```powershell
 Set-Item Env:<ENV-VAR-NAME> <ENV-VAR-VALUE>
+```
+
+### Check open process & port
+```powershell
+Get-Process -Id (Get-NetTCPConnection -LocalPort YourPortNumberHere).OwningProcess
 ```
