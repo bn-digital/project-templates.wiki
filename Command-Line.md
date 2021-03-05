@@ -23,5 +23,5 @@ Set-Item Env:<ENV-VAR-NAME> <ENV-VAR-VALUE>
 
 ### Check open process & port
 ```powershell
-Get-Process -Id (Get-NetTCPConnection -LocalPort YourPortNumberHere).OwningProcess
+Get-Process -Id (Get-NetTCPConnection -LocalPort <PORT>).OwningProcess
 ```
